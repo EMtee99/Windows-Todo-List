@@ -1,0 +1,11 @@
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\bin\Debug\net10.0\TaskPad.Core.deps.json
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\bin\Debug\net10.0\TaskPad.Core.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\bin\Debug\net10.0\TaskPad.Core.pdb
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\TaskPad.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\TaskPad.Core.AssemblyInfoInputs.cache
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\TaskPad.Core.AssemblyInfo.cs
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\TaskPad.Core.csproj.CoreCompileInputs.cache
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\TaskPad.Core.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\refint\TaskPad.Core.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\TaskPad.Core.pdb
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Core\obj\Debug\net10.0\ref\TaskPad.Core.dll

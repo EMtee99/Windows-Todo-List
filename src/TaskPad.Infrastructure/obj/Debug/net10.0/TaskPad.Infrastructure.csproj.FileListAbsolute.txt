@@ -1,0 +1,15 @@
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\bin\Debug\net10.0\TaskPad.Infrastructure.deps.json
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\bin\Debug\net10.0\TaskPad.Infrastructure.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\bin\Debug\net10.0\TaskPad.Infrastructure.pdb
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\bin\Debug\net10.0\TaskPad.Core.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\bin\Debug\net10.0\TaskPad.Core.pdb
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.AssemblyInfo.cs
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad..3612BCAA.Up2Date
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\refint\TaskPad.Infrastructure.dll
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\TaskPad.Infrastructure.pdb
+C:\Users\Micha\Documents\Windows-Todo-List\src\TaskPad.Infrastructure\obj\Debug\net10.0\ref\TaskPad.Infrastructure.dll
